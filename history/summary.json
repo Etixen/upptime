@@ -58,10 +58,10 @@
     "slug": "dillon-terzaghi",
     "status": "down",
     "uptime": "98.98%",
-    "uptimeDay": "42.34%",
+    "uptimeDay": "36.91%",
     "uptimeWeek": "86.69%",
-    "uptimeMonth": "48.89%",
-    "uptimeYear": "95.67%",
+    "uptimeMonth": "48.71%",
+    "uptimeYear": "95.66%",
     "time": 528,
     "timeDay": 0,
     "timeWeek": 540,
@@ -90,7 +90,7 @@
       "2026-11-21": 1440,
       "2026-11-20": 1440,
       "2026-11-19": 17,
-      "2026-12-11": 830
+      "2026-12-11": 909
     }
   },
   {
@@ -160,7 +160,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-11": 872,
+      "2026-12-11": 950,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -532,16 +532,16 @@
     "url": "http://www.ito-zarate.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/www.ito-zarate.com.ar.ico",
     "slug": "ito-zarate",
-    "status": "down",
+    "status": "up",
     "uptime": "95.27%",
-    "uptimeDay": "42.39%",
-    "uptimeWeek": "86.69%",
-    "uptimeMonth": "62.08%",
-    "uptimeYear": "96.72%",
+    "uptimeDay": "37.03%",
+    "uptimeWeek": "86.70%",
+    "uptimeMonth": "61.90%",
+    "uptimeYear": "96.70%",
     "time": 495,
-    "timeDay": 0,
-    "timeWeek": 447,
-    "timeMonth": 395,
+    "timeDay": 351,
+    "timeWeek": 435,
+    "timeMonth": 393,
     "timeYear": 464,
     "dailyMinutesDown": {
       "2025-12-28": 145,
@@ -567,7 +567,7 @@
       "2026-11-26": 1440,
       "2026-11-25": 1440,
       "2026-11-24": 1437,
-      "2026-12-11": 830
+      "2026-12-11": 907
     }
   },
   {
